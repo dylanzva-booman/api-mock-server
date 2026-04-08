@@ -1,0 +1,9 @@
+{
+  "method": "POST",
+  "path": "/api/users",
+  "statusCode": 201,
+  "responseBody": {
+    "id": 123,
+    "message": "User created successfully"
+  }
+}

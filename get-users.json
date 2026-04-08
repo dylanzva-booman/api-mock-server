@@ -1,0 +1,13 @@
+{
+  "method": "GET",
+  "path": "/api/users",
+  "statusCode": 200,
+  "delayMs": 100,
+  "responseBody": {
+    "users": [
+      {"id": 1, "name": "John Doe", "email": "john@example.com"},
+      {"id": 2, "name": "Jane Smith", "email": "jane@example.com"}
+    ],
+    "total": 2
+  }
+}
